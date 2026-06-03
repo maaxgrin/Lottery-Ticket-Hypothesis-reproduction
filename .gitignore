@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Local datasets downloaded by torchvision.
+data/MNIST/
+
+# Model checkpoints are generated artifacts and can be large.
+*.pt
+
+# Keep only final report-ready result files.
+results/*
+!results/
+!results/mnist/
+!results/mnist/**
+!results/gpt/
+!results/gpt/**
